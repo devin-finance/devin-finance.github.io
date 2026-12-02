@@ -8,7 +8,7 @@ redirect_from:
 
 👋 Hello! I am a Ph.D. candidate in Finance at The Pennsylvania State University. 
 
-My research focuses on how supply chains, politics, and disclosure shape corporate investment and financing, and how private capital invests in infrastructure.
+My research focuses on how supply chains, politics, and productivity shape corporate investment and financing, and how private capital invests in infrastructure.
 
 You can contact me at: zxz5471[at]psu[dot]edu.
 
